@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T02:48:26.624Z",
+  "generatedAt": "2026-12-12T02:42:21.934Z",
   "source": "https://www.strava.com",
   "label": "Strava",
   "metricLabel": "active day",
   "total": 243,
-  "totalLabel": "243 active days · 2,548 mi in the last year",
+  "totalLabel": "243 active days · 2,550 mi in the last year",
   "weeks": [
     [
       null,
@@ -12,11 +12,7 @@
       null,
       null,
       null,
-      {
-        "date": "2025-12-05",
-        "level": 2,
-        "count": 1
-      },
+      null,
       {
         "date": "2025-12-06",
         "level": 0,
@@ -1968,8 +1964,16 @@
         "level": 3,
         "count": 1
       },
-      null,
-      null,
+      {
+        "date": "2026-12-10",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-11",
+        "level": 3,
+        "count": 1
+      },
       null
     ]
   ]
