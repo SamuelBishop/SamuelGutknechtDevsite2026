@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:13:29.840Z",
+  "generatedAt": "2026-12-15T06:55:18.982Z",
   "source": "https://www.strava.com",
   "label": "Strava",
   "metricLabel": "active day",
@@ -8,11 +8,7 @@
   "weeks": [
     [
       null,
-      {
-        "date": "2025-12-08",
-        "level": 0,
-        "count": 0
-      },
+      null,
       {
         "date": "2025-12-09",
         "level": 0,
